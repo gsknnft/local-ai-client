@@ -186,6 +186,16 @@ For browsers, see:
 examples/browser-webgpu.tsx
 ```
 
+## Browser-only: WebGL context pooling
+
+`WebGLManager` shares WebGL contexts between TensorFlow.js, Three.js and WebLLM in one page. It imports
+`@tensorflow/tfjs` (an optional peer), so it is a separate ESM-only entry and stays out of the main
+import and the CommonJS bundle, both of which load in Node with no optional peers installed:
+
+```ts
+import { webGLContextManager, checkWebGLCompatibility } from "@gsknnft/local-ai-client/webgl";
+```
+
 ## Intended Claw3D Role
 
 This package should power the planned **On-Device AI** runtime profile:

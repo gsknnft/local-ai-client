@@ -12,6 +12,11 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
+    },
+    "./webgl": {
+      "types": "./dist/WebGLManager.d.ts",
+      "browser": "./dist/WebGLManager.js",
+      "import": "./dist/WebGLManager.js"
     }
   },
   "files": [
@@ -44,13 +49,17 @@
   ],
   "peerDependencies": {
     "@huggingface/transformers": ">=4.2.0",
-    "@mlc-ai/web-llm": ">=0.2.0"
+    "@mlc-ai/web-llm": ">=0.2.0",
+    "@tensorflow/tfjs": ">=4.0.0"
   },
   "peerDependenciesMeta": {
     "@huggingface/transformers": {
       "optional": true
     },
     "@mlc-ai/web-llm": {
+      "optional": true
+    },
+    "@tensorflow/tfjs": {
       "optional": true
     }
   },

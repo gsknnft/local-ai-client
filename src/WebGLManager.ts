@@ -453,4 +453,5 @@ class WebGLManager {
 }
 
 export const webGLContextManager = WebGLManager.getInstance();
+export { WebGLManager };
 export default WebGLManager;

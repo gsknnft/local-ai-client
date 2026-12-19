@@ -36,9 +36,5 @@ export type {
   // compat
   WebLLMClientOptions,
 } from "./types.js";
-export {
-  checkWebGLCompatibility,
-  webGLContextManager,
-  default as WebGLManager,
-} from "./WebGLManager.js";
-export type { ThreeRendererLike, WebLLMLoadOptions } from "./WebGLManager.js";
+// WebGLManager (TensorFlow.js + Three.js + WebLLM context pooling) is browser-only and
+// imports @tensorflow/tfjs, so it lives at "@gsknnft/local-ai-client/webgl", not here.
